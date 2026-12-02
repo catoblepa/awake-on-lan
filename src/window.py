@@ -286,6 +286,7 @@ class awakeonlanWindow(Adw.ApplicationWindow):
         dialog.content_box.prepend(icon)
 
         dialog.set_title(_('Edit Remote'))
+        dialog.add_button.set_label(_('Save'))
 
         dialog.name_entry.set_text(client.name)
         dialog.mac_entry.set_text(client.get_mac_address())
