@@ -101,7 +101,12 @@ class WolClient:
         s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
         s.setsockopt(socket.SOL_SOCKET, socket.SO_BROADCAST, 1)
         magic = b"\xff" * 6 + self.mac_address * 16
-        s.sendto(magic, ((self.hostname or "<broadcast>"), self.port))
+        s.sendto(magic, ("<broadcast>", self.port))
+        if self.hostname:
+            try:
+                s.sendto(magic, (self.hostname, self.port))
+            except OSError:
+                pass
         s.close()
 
 
