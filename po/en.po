@@ -98,6 +98,22 @@ msgstr "Sent magic packet to {name}"
 msgid "Remote added"
 msgstr "Remote added"
 
+#: src/window.py:143
+msgid "Online"
+msgstr "Online"
+
+#: src/window.py:145
+msgid "Offline"
+msgstr "Offline"
+
+#: src/window.py:147
+msgid "Checking..."
+msgstr "Checking..."
+
+#: src/window.py:149
+msgid "Status not available: no hostname set"
+msgstr "Status not available: no hostname set"
+
 #: src/window.py:144
 #, python-brace-format
 msgid "{name} edited"
@@ -123,6 +139,10 @@ msgstr "Edit Remote"
 #: src/window.ui:23 src/add_dialog.ui:20
 msgid "Add"
 msgstr "Add"
+
+#: src/window.py:289
+msgid "Save"
+msgstr "Save"
 
 #: src/window.ui:32
 msgid "Menu"

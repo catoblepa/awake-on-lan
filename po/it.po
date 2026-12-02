@@ -98,6 +98,22 @@ msgstr "Inviato pacchetto magico a {name}"
 msgid "Remote added"
 msgstr "Aggiunto remoto"
 
+#: src/window.py:143
+msgid "Online"
+msgstr "Online"
+
+#: src/window.py:145
+msgid "Offline"
+msgstr "Offline"
+
+#: src/window.py:147
+msgid "Checking..."
+msgstr "Verifica in corso…"
+
+#: src/window.py:149
+msgid "Status not available: no hostname set"
+msgstr "Stato non disponibile: nome host non impostato"
+
 #: src/window.py:144
 #, python-brace-format
 msgid "{name} edited"
@@ -123,6 +139,10 @@ msgstr "Modifica PC remoto"
 #: src/window.ui:23 src/add_dialog.ui:20
 msgid "Add"
 msgstr "Aggiungi"
+
+#: src/window.py:289
+msgid "Save"
+msgstr "Salva"
 
 #: src/window.ui:32
 msgid "Menu"
